@@ -1,0 +1,17 @@
+{
+  "change_id": "CHANGE-LAB-001",
+  "target": "canary.lab.example.com",
+  "expected_kernel": "lab-kernel-b",
+  "package": {"name": "linux-image-lab", "version": "2.0-lab1"},
+  "approvals": {
+    "change_approved": false,
+    "window_confirmed": false,
+    "console_verified": false,
+    "backup_verified": false,
+    "restore_rehearsed": false,
+    "advisory_reviewed": false,
+    "package_plan_reviewed": false,
+    "platform_compatibility_reviewed": false,
+    "boot_space_reviewed": false
+  }
+}

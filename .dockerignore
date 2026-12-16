@@ -1,0 +1,8 @@
+**
+!maintenance/
+!maintenance/*.py
+!tests/
+!tests/*.py
+!Dockerfile
+**/__pycache__/
+**/*.pyc
